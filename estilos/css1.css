@@ -1,0 +1,103 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    background-color: #FFF5F5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4A2C2A;
+}
+
+/* HEADER */
+header{
+    background-color: #FFD8CC;
+    padding: 20px;
+    text-align: center;
+    position:fixed;
+}
+
+/* TITULO */
+h1{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* LINKS */
+nav a{
+    text-decoration: none;
+    color: #4A2C2A;
+    font-size: 16px;
+}
+
+/* CONTENIDO */
+main{
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+/* PARRAFOS */
+p{
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* IMAGEN */
+img{
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid #FFB199;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #fba084;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 40px;
+}
+
+/* NOMBRE */
+.nombre{
+    font-weight: bold;
+}
+
+/* SACAR PUNTITOS Y ESPACIAR LISTA */
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+/* CADA INTERES */
+li{
+    background-color: #FAEDE6;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    main{
+        padding: 0 10px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
